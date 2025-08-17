@@ -1,0 +1,180 @@
+.container1 {
+    text-align: center;
+    text-decoration: underline;
+    background-image: linear-gradient(red, green, yellow);
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+.container2 {
+    /* height: 100px; */
+    width: 800px;
+    border: 2px solid red;
+    border-radius: 15px;
+    text-align: center;
+    background-color: aqua;
+    font-weight: bold;
+    margin: 0px auto;
+    margin-top: 20px;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.container3 {
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: aquamarine;
+    padding-top: 15px;
+    margin-top: 30px;
+}
+
+.div1 {
+    display: flex;
+}
+
+.div1 p {
+    height: 70px;
+    width: 350px;
+    border: 2px solid green;
+    border-radius: 15px;
+    background-color: aqua;
+    text-align: center;
+    font-weight: bold;
+    margin-top: -15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding: 20px;
+}
+
+.div2 {
+    margin-left: 400px;
+    margin-bottom: -14px;
+}
+
+.div2 p {
+    height: 90px;
+    width: 350px;
+    border: 2px solid green;
+    border-radius: 15px;
+    background-color: aqua;
+    text-align: center;
+    font-weight: bold;
+    margin-top: -15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding: 20px;
+
+}
+
+.container4 {
+    text-align: center;
+    text-decoration: underline;
+    background-image: linear-gradient(red, yellow, red);
+}
+
+.container5 {
+    height: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-image: radial-gradient(blue, aqua, green);
+
+}
+
+.div3 {
+    height: 100px;
+    width: 200px;
+    border: 2px solid red;
+    border-radius: 10px;
+    color: brown;
+    background-color: yellow;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+    padding-bottom: 20px;
+}
+
+.container6 {
+    /* display: flex; */
+    height: 300px;
+    width: 1300px;
+    display: grid;
+    border: 2px solid black;
+    row-gap: 5px;
+    column-gap: 5px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.container6 h2 {
+    background-color: red;
+    color: white;
+    text-align: center;
+    grid-column: 1/5;
+}
+
+.first {
+    height: 70px;
+    width: 350px;
+    text-align: center;
+    background-color: lightgreen;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+.second {
+    height: 70px;
+    width: 350px;
+    text-align: center;
+    background-color: lightblue;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.third {
+    height: 70px;
+    width: 350px;
+    text-align: center;
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+
+.fourth {
+    height: 200px;
+    width: 150px;
+    text-decoration: underline;
+    background-color: black;
+    color: white;
+    /* font-weight: bold; */
+    /* font-size: 20px; */
+    grid-column-start: 4;
+    grid-row: 2/8;
+}
+
+.fifth {
+    height: 100px;
+    background-color: orange;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    grid-column: 1/4;
+
+}
+
+.sixth {
+    background-color: aqua;
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    grid-column: 1/5;
+}
